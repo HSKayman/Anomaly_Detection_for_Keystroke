@@ -21,3 +21,17 @@ The successful outcome was then presented.
 ## Future Work
 
 This project is ongoing, and future updates will be committed to this repository as they become available.
+
+## Repository Structure
+
+| Path | Description |
+|------|-------------|
+| `Anemoly_Dedection.ipynb` | Elliptic Envelope anomaly detection on simulated keystroke-like blobs |
+| `Anemoly_Dedection_via_Real_Data.ipynb` | Anomaly detection on real (masked) keystroke/tap dynamics |
+| `Pratice_Of_Keystroke_Analysis.ipynb` | Exploratory analysis of the DSL Strong Password keystroke dataset |
+| `Document/` | Supporting project documents |
+| `Week_I.pptx`, `Week_II.pptx`, `Week_IV.pdf` | Weekly presentation / report materials |
+
+## Methods
+
+Primary outlier/anomaly techniques explored include Elliptic Envelope and related statistical detectors on hold-time / digraph (DD/UD) keystroke features.
