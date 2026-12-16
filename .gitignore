@@ -1,0 +1,27 @@
+
+# --- common junk (added 2026-12-16) ---
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+# Jupyter
+.ipynb_checkpoints/
+# Node
+node_modules/
+# Rust / CMake
+target/
+# Secrets
+.env
+# OS / editor / Dropbox
+.DS_Store
+Thumbs.db
+desktop.ini
+.dropbox
+.dropbox.attr
+.dropbox.cache/
+.idea/
+.vscode/
